@@ -1,0 +1,1630 @@
+[
+  {
+    "text": "midnight dessert waffle zomato 290",
+    "true_category": "Food",
+    "predicted_category": "Bills",
+    "confidence": 0.4466,
+    "is_not_sure": false,
+    "template_id": "food_02",
+    "top3": [
+      {
+        "category": "Bills",
+        "score": 0.4466
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1866
+      },
+      {
+        "category": "Travel",
+        "score": 0.1186
+      }
+    ]
+  },
+  {
+    "text": "zomato momos evening craving 160",
+    "true_category": "Food",
+    "predicted_category": "Bills",
+    "confidence": 0.3959,
+    "is_not_sure": false,
+    "template_id": "food_02",
+    "top3": [
+      {
+        "category": "Bills",
+        "score": 0.3959
+      },
+      {
+        "category": "Food",
+        "score": 0.2805
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.1448
+      }
+    ]
+  },
+  {
+    "text": "bigbasket monthly ration rice dal 2450",
+    "true_category": "Food",
+    "predicted_category": "Bills",
+    "confidence": 0.5405,
+    "is_not_sure": false,
+    "template_id": "food_09",
+    "top3": [
+      {
+        "category": "Bills",
+        "score": 0.5405
+      },
+      {
+        "category": "Food",
+        "score": 0.1827
+      },
+      {
+        "category": "Health",
+        "score": 0.1305
+      }
+    ]
+  },
+  {
+    "text": "dmart atta oil sugar staples 1680",
+    "true_category": "Food",
+    "predicted_category": "Shopping",
+    "confidence": 0.3282,
+    "is_not_sure": false,
+    "template_id": "food_09",
+    "top3": [
+      {
+        "category": "Shopping",
+        "score": 0.3282
+      },
+      {
+        "category": "Health",
+        "score": 0.2634
+      },
+      {
+        "category": "Education",
+        "score": 0.1176
+      }
+    ]
+  },
+  {
+    "text": "rasmalai cup dessert shop 140",
+    "true_category": "Food",
+    "predicted_category": "Other",
+    "confidence": 0.511,
+    "is_not_sure": false,
+    "template_id": "food_16",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.511
+      },
+      {
+        "category": "Shopping",
+        "score": 0.157
+      },
+      {
+        "category": "Food",
+        "score": 0.1533
+      }
+    ]
+  },
+  {
+    "text": "share auto to college gate 20",
+    "true_category": "Travel",
+    "predicted_category": "Education",
+    "confidence": 0.3779,
+    "is_not_sure": false,
+    "template_id": "travel_01",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.3779
+      },
+      {
+        "category": "Travel",
+        "score": 0.3237
+      },
+      {
+        "category": "Bills",
+        "score": 0.1991
+      }
+    ]
+  },
+  {
+    "text": "railway platform entry ticket 10",
+    "true_category": "Travel",
+    "predicted_category": "Entertainment",
+    "confidence": 0.5557,
+    "is_not_sure": false,
+    "template_id": "travel_07",
+    "top3": [
+      {
+        "category": "Entertainment",
+        "score": 0.5557
+      },
+      {
+        "category": "Other",
+        "score": 0.2442
+      },
+      {
+        "category": "Travel",
+        "score": 0.1491
+      }
+    ]
+  },
+  {
+    "text": "valet parking tip restaurant 50",
+    "true_category": "Travel",
+    "predicted_category": "Other",
+    "confidence": 0.5656,
+    "is_not_sure": false,
+    "template_id": "travel_10",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.5656
+      },
+      {
+        "category": "Food",
+        "score": 0.2783
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.0533
+      }
+    ]
+  },
+  {
+    "text": "street parking slip hourly 40",
+    "true_category": "Travel",
+    "predicted_category": "Entertainment",
+    "confidence": 0.4607,
+    "is_not_sure": false,
+    "template_id": "travel_10",
+    "top3": [
+      {
+        "category": "Entertainment",
+        "score": 0.4607
+      },
+      {
+        "category": "Travel",
+        "score": 0.3567
+      },
+      {
+        "category": "Other",
+        "score": 0.0681
+      }
+    ]
+  },
+  {
+    "text": "helmet visor replacement shop 280",
+    "true_category": "Travel",
+    "predicted_category": "Other",
+    "confidence": 0.6483,
+    "is_not_sure": false,
+    "template_id": "travel_18",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.6483
+      },
+      {
+        "category": "Travel",
+        "score": 0.1645
+      },
+      {
+        "category": "Health",
+        "score": 0.0939
+      }
+    ]
+  },
+  {
+    "text": "lic life insurance premium 6800",
+    "true_category": "Bills",
+    "predicted_category": "Travel",
+    "confidence": 0.4726,
+    "is_not_sure": false,
+    "template_id": "bills_11",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.4726
+      },
+      {
+        "category": "Education",
+        "score": 0.2196
+      },
+      {
+        "category": "Other",
+        "score": 0.1471
+      }
+    ]
+  },
+  {
+    "text": "home contents insurance cover 1800",
+    "true_category": "Bills",
+    "predicted_category": "Travel",
+    "confidence": 0.4873,
+    "is_not_sure": false,
+    "template_id": "bills_11",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.4873
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1443
+      },
+      {
+        "category": "Other",
+        "score": 0.142
+      }
+    ]
+  },
+  {
+    "text": "accident cover policy renewal 750",
+    "true_category": "Bills",
+    "predicted_category": "Travel",
+    "confidence": 0.3898,
+    "is_not_sure": false,
+    "template_id": "bills_11",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.3898
+      },
+      {
+        "category": "Bills",
+        "score": 0.2247
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1382
+      }
+    ]
+  },
+  {
+    "text": "amazon prime annual membership 1499",
+    "true_category": "Bills",
+    "predicted_category": "Shopping",
+    "confidence": 0.378,
+    "is_not_sure": false,
+    "template_id": "bills_13",
+    "top3": [
+      {
+        "category": "Shopping",
+        "score": 0.378
+      },
+      {
+        "category": "Bills",
+        "score": 0.2667
+      },
+      {
+        "category": "Other",
+        "score": 0.2541
+      }
+    ]
+  },
+  {
+    "text": "youtube premium family plan 299",
+    "true_category": "Bills",
+    "predicted_category": "Entertainment",
+    "confidence": 0.5861,
+    "is_not_sure": false,
+    "template_id": "bills_13",
+    "top3": [
+      {
+        "category": "Entertainment",
+        "score": 0.5861
+      },
+      {
+        "category": "Education",
+        "score": 0.1533
+      },
+      {
+        "category": "Bills",
+        "score": 0.0865
+      }
+    ]
+  },
+  {
+    "text": "google one cloud storage 130",
+    "true_category": "Bills",
+    "predicted_category": "Entertainment",
+    "confidence": 0.2787,
+    "is_not_sure": true,
+    "template_id": "bills_13",
+    "top3": [
+      {
+        "category": "Entertainment",
+        "score": 0.2787
+      },
+      {
+        "category": "Bills",
+        "score": 0.2507
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1975
+      }
+    ]
+  },
+  {
+    "text": "newspaper kaaranuku koduthen 170",
+    "true_category": "Bills",
+    "predicted_category": "Travel",
+    "confidence": 0.4858,
+    "is_not_sure": false,
+    "template_id": "bills_22",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.4858
+      },
+      {
+        "category": "Bills",
+        "score": 0.2196
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1291
+      }
+    ]
+  },
+  {
+    "text": "flipkart mixer grinder appliance 2699",
+    "true_category": "Shopping",
+    "predicted_category": "Bills",
+    "confidence": 0.4366,
+    "is_not_sure": false,
+    "template_id": "shopping_02",
+    "top3": [
+      {
+        "category": "Bills",
+        "score": 0.4366
+      },
+      {
+        "category": "Food",
+        "score": 0.1307
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1071
+      }
+    ]
+  },
+  {
+    "text": "westside trousers shopping 2299",
+    "true_category": "Shopping",
+    "predicted_category": "Food",
+    "confidence": 0.4101,
+    "is_not_sure": false,
+    "template_id": "shopping_05",
+    "top3": [
+      {
+        "category": "Food",
+        "score": 0.4101
+      },
+      {
+        "category": "Shopping",
+        "score": 0.3782
+      },
+      {
+        "category": "Travel",
+        "score": 0.0721
+      }
+    ]
+  },
+  {
+    "text": "local boutique blouse stitching 650",
+    "true_category": "Shopping",
+    "predicted_category": "Other",
+    "confidence": 0.446,
+    "is_not_sure": false,
+    "template_id": "shopping_05",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.446
+      },
+      {
+        "category": "Health",
+        "score": 0.2687
+      },
+      {
+        "category": "Education",
+        "score": 0.0783
+      }
+    ]
+  },
+  {
+    "text": "tailor stitching shirt cloth 550",
+    "true_category": "Shopping",
+    "predicted_category": "Other",
+    "confidence": 0.4683,
+    "is_not_sure": false,
+    "template_id": "shopping_05",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.4683
+      },
+      {
+        "category": "Shopping",
+        "score": 0.3746
+      },
+      {
+        "category": "Education",
+        "score": 0.0486
+      }
+    ]
+  },
+  {
+    "text": "handbag tote office carry 1699",
+    "true_category": "Shopping",
+    "predicted_category": "Travel",
+    "confidence": 0.6137,
+    "is_not_sure": false,
+    "template_id": "shopping_12",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.6137
+      },
+      {
+        "category": "Food",
+        "score": 0.1366
+      },
+      {
+        "category": "Other",
+        "score": 0.1014
+      }
+    ]
+  },
+  {
+    "text": "silver earrings jhumka shop 650",
+    "true_category": "Shopping",
+    "predicted_category": "Other",
+    "confidence": 0.5956,
+    "is_not_sure": false,
+    "template_id": "shopping_12",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.5956
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1572
+      },
+      {
+        "category": "Food",
+        "score": 0.0939
+      }
+    ]
+  },
+  {
+    "text": "gift box birthday friend watch 1850",
+    "true_category": "Shopping",
+    "predicted_category": "Other",
+    "confidence": 0.3181,
+    "is_not_sure": false,
+    "template_id": "shopping_15",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.3181
+      },
+      {
+        "category": "Shopping",
+        "score": 0.2819
+      },
+      {
+        "category": "Food",
+        "score": 0.2603
+      }
+    ]
+  },
+  {
+    "text": "anniversary flower bouquet shop 750",
+    "true_category": "Shopping",
+    "predicted_category": "Other",
+    "confidence": 0.5457,
+    "is_not_sure": false,
+    "template_id": "shopping_15",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.5457
+      },
+      {
+        "category": "Food",
+        "score": 0.1083
+      },
+      {
+        "category": "Shopping",
+        "score": 0.104
+      }
+    ]
+  },
+  {
+    "text": "wedding envelope saree gift 2400",
+    "true_category": "Shopping",
+    "predicted_category": "Other",
+    "confidence": 0.5938,
+    "is_not_sure": false,
+    "template_id": "shopping_15",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.5938
+      },
+      {
+        "category": "Shopping",
+        "score": 0.2461
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.0576
+      }
+    ]
+  },
+  {
+    "text": "toy car gift nephew shop 680",
+    "true_category": "Shopping",
+    "predicted_category": "Travel",
+    "confidence": 0.5088,
+    "is_not_sure": false,
+    "template_id": "shopping_15",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.5088
+      },
+      {
+        "category": "Shopping",
+        "score": 0.2222
+      },
+      {
+        "category": "Other",
+        "score": 0.1386
+      }
+    ]
+  },
+  {
+    "text": "diwali diyas fairy lights 490",
+    "true_category": "Shopping",
+    "predicted_category": "Other",
+    "confidence": 0.4262,
+    "is_not_sure": false,
+    "template_id": "shopping_15",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.4262
+      },
+      {
+        "category": "Travel",
+        "score": 0.2277
+      },
+      {
+        "category": "Shopping",
+        "score": 0.0837
+      }
+    ]
+  },
+  {
+    "text": "greeting card gift wrap roll 160",
+    "true_category": "Shopping",
+    "predicted_category": "Entertainment",
+    "confidence": 0.2985,
+    "is_not_sure": false,
+    "template_id": "shopping_15",
+    "top3": [
+      {
+        "category": "Entertainment",
+        "score": 0.2985
+      },
+      {
+        "category": "Travel",
+        "score": 0.1926
+      },
+      {
+        "category": "Shopping",
+        "score": 0.189
+      }
+    ]
+  },
+  {
+    "text": "soap paste brush kadai la 290",
+    "true_category": "Shopping",
+    "predicted_category": "Other",
+    "confidence": 0.3577,
+    "is_not_sure": false,
+    "template_id": "shopping_22",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.3577
+      },
+      {
+        "category": "Shopping",
+        "score": 0.3141
+      },
+      {
+        "category": "Food",
+        "score": 0.1931
+      }
+    ]
+  },
+  {
+    "text": "bedsheet rendu vanginen 950",
+    "true_category": "Shopping",
+    "predicted_category": "Education",
+    "confidence": 0.2775,
+    "is_not_sure": true,
+    "template_id": "shopping_22",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.2775
+      },
+      {
+        "category": "Shopping",
+        "score": 0.2151
+      },
+      {
+        "category": "Food",
+        "score": 0.1776
+      }
+    ]
+  },
+  {
+    "text": "pudavai amma ku eduthen 2200",
+    "true_category": "Shopping",
+    "predicted_category": "Travel",
+    "confidence": 0.3688,
+    "is_not_sure": false,
+    "template_id": "shopping_22",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.3688
+      },
+      {
+        "category": "Shopping",
+        "score": 0.3225
+      },
+      {
+        "category": "Health",
+        "score": 0.074
+      }
+    ]
+  },
+  {
+    "text": "ultrasound abdomen scan report 1400",
+    "true_category": "Health",
+    "predicted_category": "Education",
+    "confidence": 0.4064,
+    "is_not_sure": false,
+    "template_id": "health_06",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.4064
+      },
+      {
+        "category": "Health",
+        "score": 0.2226
+      },
+      {
+        "category": "Travel",
+        "score": 0.1623
+      }
+    ]
+  },
+  {
+    "text": "ayurvedic churna kottakkal shop 340",
+    "true_category": "Health",
+    "predicted_category": "Other",
+    "confidence": 0.4628,
+    "is_not_sure": false,
+    "template_id": "health_13",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.4628
+      },
+      {
+        "category": "Food",
+        "score": 0.2738
+      },
+      {
+        "category": "Health",
+        "score": 0.1335
+      }
+    ]
+  },
+  {
+    "text": "chyawanprash immunity jar 395",
+    "true_category": "Health",
+    "predicted_category": "Other",
+    "confidence": 0.4874,
+    "is_not_sure": false,
+    "template_id": "health_13",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.4874
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1539
+      },
+      {
+        "category": "Health",
+        "score": 0.1287
+      }
+    ]
+  },
+  {
+    "text": "period cramp heat patch box 290",
+    "true_category": "Health",
+    "predicted_category": "Other",
+    "confidence": 0.3545,
+    "is_not_sure": false,
+    "template_id": "health_16",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.3545
+      },
+      {
+        "category": "Health",
+        "score": 0.1635
+      },
+      {
+        "category": "Food",
+        "score": 0.1616
+      }
+    ]
+  },
+  {
+    "text": "medicated dandruff shampoo 345",
+    "true_category": "Health",
+    "predicted_category": "Shopping",
+    "confidence": 0.5866,
+    "is_not_sure": false,
+    "template_id": "health_16",
+    "top3": [
+      {
+        "category": "Shopping",
+        "score": 0.5866
+      },
+      {
+        "category": "Health",
+        "score": 0.2165
+      },
+      {
+        "category": "Other",
+        "score": 0.104
+      }
+    ]
+  },
+  {
+    "text": "moisturizer prescribed dermat 520",
+    "true_category": "Health",
+    "predicted_category": "Shopping",
+    "confidence": 0.5431,
+    "is_not_sure": false,
+    "template_id": "health_16",
+    "top3": [
+      {
+        "category": "Shopping",
+        "score": 0.5431
+      },
+      {
+        "category": "Health",
+        "score": 0.1334
+      },
+      {
+        "category": "Other",
+        "score": 0.1019
+      }
+    ]
+  },
+  {
+    "text": "sports massage recovery session 1600",
+    "true_category": "Health",
+    "predicted_category": "Education",
+    "confidence": 0.2812,
+    "is_not_sure": false,
+    "template_id": "health_18",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.2812
+      },
+      {
+        "category": "Other",
+        "score": 0.2655
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.2099
+      }
+    ]
+  },
+  {
+    "text": "chiropractor spine adjustment 1400",
+    "true_category": "Health",
+    "predicted_category": "Other",
+    "confidence": 0.4721,
+    "is_not_sure": false,
+    "template_id": "health_18",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.4721
+      },
+      {
+        "category": "Health",
+        "score": 0.1742
+      },
+      {
+        "category": "Bills",
+        "score": 0.1123
+      }
+    ]
+  },
+  {
+    "text": "posture corrector belt back 699",
+    "true_category": "Health",
+    "predicted_category": "Shopping",
+    "confidence": 0.5186,
+    "is_not_sure": false,
+    "template_id": "health_18",
+    "top3": [
+      {
+        "category": "Shopping",
+        "score": 0.5186
+      },
+      {
+        "category": "Other",
+        "score": 0.1164
+      },
+      {
+        "category": "Health",
+        "score": 0.0939
+      }
+    ]
+  },
+  {
+    "text": "foam roller muscle recovery 899",
+    "true_category": "Health",
+    "predicted_category": "Shopping",
+    "confidence": 0.3196,
+    "is_not_sure": false,
+    "template_id": "health_18",
+    "top3": [
+      {
+        "category": "Shopping",
+        "score": 0.3196
+      },
+      {
+        "category": "Other",
+        "score": 0.2509
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.2278
+      }
+    ]
+  },
+  {
+    "text": "paid prescription bill chemist 430",
+    "true_category": "Health",
+    "predicted_category": "Bills",
+    "confidence": 0.6244,
+    "is_not_sure": false,
+    "template_id": "health_25",
+    "top3": [
+      {
+        "category": "Bills",
+        "score": 0.6244
+      },
+      {
+        "category": "Health",
+        "score": 0.2962
+      },
+      {
+        "category": "Education",
+        "score": 0.0257
+      }
+    ]
+  },
+  {
+    "text": "diagnostic report fee centre 690",
+    "true_category": "Health",
+    "predicted_category": "Education",
+    "confidence": 0.7136,
+    "is_not_sure": false,
+    "template_id": "health_25",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.7136
+      },
+      {
+        "category": "Travel",
+        "score": 0.075
+      },
+      {
+        "category": "Bills",
+        "score": 0.0568
+      }
+    ]
+  },
+  {
+    "text": "health screening camp fee 999",
+    "true_category": "Health",
+    "predicted_category": "Education",
+    "confidence": 0.3277,
+    "is_not_sure": false,
+    "template_id": "health_25",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.3277
+      },
+      {
+        "category": "Health",
+        "score": 0.2528
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.1688
+      }
+    ]
+  },
+  {
+    "text": "pluralsight annual skill plan 4500",
+    "true_category": "Education",
+    "predicted_category": "Bills",
+    "confidence": 0.6912,
+    "is_not_sure": false,
+    "template_id": "edu_01",
+    "top3": [
+      {
+        "category": "Bills",
+        "score": 0.6912
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.0943
+      },
+      {
+        "category": "Health",
+        "score": 0.051
+      }
+    ]
+  },
+  {
+    "text": "geometry box and graph sheets 180",
+    "true_category": "Education",
+    "predicted_category": "Food",
+    "confidence": 0.6523,
+    "is_not_sure": false,
+    "template_id": "edu_05",
+    "top3": [
+      {
+        "category": "Food",
+        "score": 0.6523
+      },
+      {
+        "category": "Education",
+        "score": 0.13
+      },
+      {
+        "category": "Health",
+        "score": 0.0775
+      }
+    ]
+  },
+  {
+    "text": "highlighters sticky notes pad 210",
+    "true_category": "Education",
+    "predicted_category": "Travel",
+    "confidence": 0.4434,
+    "is_not_sure": false,
+    "template_id": "edu_05",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.4434
+      },
+      {
+        "category": "Education",
+        "score": 0.3342
+      },
+      {
+        "category": "Health",
+        "score": 0.0729
+      }
+    ]
+  },
+  {
+    "text": "whiteboard markers dry erase 160",
+    "true_category": "Education",
+    "predicted_category": "Food",
+    "confidence": 0.3127,
+    "is_not_sure": false,
+    "template_id": "edu_13",
+    "top3": [
+      {
+        "category": "Food",
+        "score": 0.3127
+      },
+      {
+        "category": "Other",
+        "score": 0.3065
+      },
+      {
+        "category": "Education",
+        "score": 0.1515
+      }
+    ]
+  },
+  {
+    "text": "folder document sleeves pack 140",
+    "true_category": "Education",
+    "predicted_category": "Shopping",
+    "confidence": 0.5326,
+    "is_not_sure": false,
+    "template_id": "edu_13",
+    "top3": [
+      {
+        "category": "Shopping",
+        "score": 0.5326
+      },
+      {
+        "category": "Health",
+        "score": 0.153
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.1133
+      }
+    ]
+  },
+  {
+    "text": "index tabs bookmark flags 95",
+    "true_category": "Education",
+    "predicted_category": "Health",
+    "confidence": 0.2751,
+    "is_not_sure": true,
+    "template_id": "edu_13",
+    "top3": [
+      {
+        "category": "Health",
+        "score": 0.2751
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.1704
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1399
+      }
+    ]
+  },
+  {
+    "text": "magazine economist monthly issue 320",
+    "true_category": "Education",
+    "predicted_category": "Bills",
+    "confidence": 0.3438,
+    "is_not_sure": false,
+    "template_id": "edu_16",
+    "top3": [
+      {
+        "category": "Bills",
+        "score": 0.3438
+      },
+      {
+        "category": "Health",
+        "score": 0.2996
+      },
+      {
+        "category": "Education",
+        "score": 0.2471
+      }
+    ]
+  },
+  {
+    "text": "cinema samosa coffee break 240",
+    "true_category": "Entertainment",
+    "predicted_category": "Food",
+    "confidence": 0.4145,
+    "is_not_sure": false,
+    "template_id": "ent_02",
+    "top3": [
+      {
+        "category": "Food",
+        "score": 0.4145
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.402
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1055
+      }
+    ]
+  },
+  {
+    "text": "imax snack voucher prebook 490",
+    "true_category": "Entertainment",
+    "predicted_category": "Other",
+    "confidence": 0.2176,
+    "is_not_sure": true,
+    "template_id": "ent_02",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.2176
+      },
+      {
+        "category": "Food",
+        "score": 0.21
+      },
+      {
+        "category": "Education",
+        "score": 0.1951
+      }
+    ]
+  },
+  {
+    "text": "bookmyshow convenience fee add 95",
+    "true_category": "Entertainment",
+    "predicted_category": "Education",
+    "confidence": 0.5795,
+    "is_not_sure": false,
+    "template_id": "ent_10",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.5795
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.2314
+      },
+      {
+        "category": "Bills",
+        "score": 0.0995
+      }
+    ]
+  },
+  {
+    "text": "book fair hall entry pass 50",
+    "true_category": "Entertainment",
+    "predicted_category": "Education",
+    "confidence": 0.4824,
+    "is_not_sure": false,
+    "template_id": "ent_10",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.4824
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.4549
+      },
+      {
+        "category": "Bills",
+        "score": 0.0223
+      }
+    ]
+  },
+  {
+    "text": "audible audiobook credit plan 199",
+    "true_category": "Entertainment",
+    "predicted_category": "Bills",
+    "confidence": 0.4984,
+    "is_not_sure": false,
+    "template_id": "ent_13",
+    "top3": [
+      {
+        "category": "Bills",
+        "score": 0.4984
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.2103
+      },
+      {
+        "category": "Education",
+        "score": 0.078
+      }
+    ]
+  },
+  {
+    "text": "pocket fm coin audio story 99",
+    "true_category": "Entertainment",
+    "predicted_category": "Other",
+    "confidence": 0.7625,
+    "is_not_sure": false,
+    "template_id": "ent_13",
+    "top3": [
+      {
+        "category": "Other",
+        "score": 0.7625
+      },
+      {
+        "category": "Shopping",
+        "score": 0.0979
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.0407
+      }
+    ]
+  },
+  {
+    "text": "vinyl record retro album 1650",
+    "true_category": "Entertainment",
+    "predicted_category": "Education",
+    "confidence": 0.4364,
+    "is_not_sure": false,
+    "template_id": "ent_13",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.4364
+      },
+      {
+        "category": "Travel",
+        "score": 0.3081
+      },
+      {
+        "category": "Other",
+        "score": 0.0759
+      }
+    ]
+  },
+  {
+    "text": "classical dance recital pass 300",
+    "true_category": "Entertainment",
+    "predicted_category": "Education",
+    "confidence": 0.4243,
+    "is_not_sure": false,
+    "template_id": "ent_16",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.4243
+      },
+      {
+        "category": "Health",
+        "score": 0.2909
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.172
+      }
+    ]
+  },
+  {
+    "text": "bluedart box shipping charge 340",
+    "true_category": "Other",
+    "predicted_category": "Bills",
+    "confidence": 0.4607,
+    "is_not_sure": false,
+    "template_id": "other_08",
+    "top3": [
+      {
+        "category": "Bills",
+        "score": 0.4607
+      },
+      {
+        "category": "Health",
+        "score": 0.156
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1439
+      }
+    ]
+  },
+  {
+    "text": "delhivery pickup return pack 210",
+    "true_category": "Other",
+    "predicted_category": "Travel",
+    "confidence": 0.4925,
+    "is_not_sure": false,
+    "template_id": "other_08",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.4925
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1556
+      },
+      {
+        "category": "Health",
+        "score": 0.1108
+      }
+    ]
+  },
+  {
+    "text": "pan card correction apply fee 107",
+    "true_category": "Other",
+    "predicted_category": "Education",
+    "confidence": 0.6031,
+    "is_not_sure": false,
+    "template_id": "other_08",
+    "top3": [
+      {
+        "category": "Education",
+        "score": 0.6031
+      },
+      {
+        "category": "Bills",
+        "score": 0.2362
+      },
+      {
+        "category": "Travel",
+        "score": 0.0485
+      }
+    ]
+  },
+  {
+    "text": "vet clinic vaccine pet dog 1100",
+    "true_category": "Other",
+    "predicted_category": "Health",
+    "confidence": 0.7693,
+    "is_not_sure": false,
+    "template_id": "other_09",
+    "top3": [
+      {
+        "category": "Health",
+        "score": 0.7693
+      },
+      {
+        "category": "Other",
+        "score": 0.1425
+      },
+      {
+        "category": "Shopping",
+        "score": 0.0209
+      }
+    ]
+  },
+  {
+    "text": "aquarium fish flakes food 180",
+    "true_category": "Other",
+    "predicted_category": "Food",
+    "confidence": 0.4161,
+    "is_not_sure": false,
+    "template_id": "other_09",
+    "top3": [
+      {
+        "category": "Food",
+        "score": 0.4161
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.1947
+      },
+      {
+        "category": "Health",
+        "score": 0.1326
+      }
+    ]
+  },
+  {
+    "text": "pet grooming bath nail clip 750",
+    "true_category": "Other",
+    "predicted_category": "Shopping",
+    "confidence": 0.5163,
+    "is_not_sure": false,
+    "template_id": "other_09",
+    "top3": [
+      {
+        "category": "Shopping",
+        "score": 0.5163
+      },
+      {
+        "category": "Other",
+        "score": 0.3102
+      },
+      {
+        "category": "Travel",
+        "score": 0.0546
+      }
+    ]
+  },
+  {
+    "text": "bird seed cage feeder 260",
+    "true_category": "Other",
+    "predicted_category": "Travel",
+    "confidence": 0.2687,
+    "is_not_sure": true,
+    "template_id": "other_09",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.2687
+      },
+      {
+        "category": "Other",
+        "score": 0.2074
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1434
+      }
+    ]
+  },
+  {
+    "text": "baby naming ceremony gift 1100",
+    "true_category": "Other",
+    "predicted_category": "Shopping",
+    "confidence": 0.4314,
+    "is_not_sure": false,
+    "template_id": "other_14",
+    "top3": [
+      {
+        "category": "Shopping",
+        "score": 0.4314
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.316
+      },
+      {
+        "category": "Other",
+        "score": 0.1245
+      }
+    ]
+  },
+  {
+    "text": "farewell team collection pool 350",
+    "true_category": "Other",
+    "predicted_category": "Entertainment",
+    "confidence": 0.4066,
+    "is_not_sure": false,
+    "template_id": "other_14",
+    "top3": [
+      {
+        "category": "Entertainment",
+        "score": 0.4066
+      },
+      {
+        "category": "Bills",
+        "score": 0.1516
+      },
+      {
+        "category": "Health",
+        "score": 0.1179
+      }
+    ]
+  },
+  {
+    "text": "teacher appreciation pool 250",
+    "true_category": "Other",
+    "predicted_category": "Health",
+    "confidence": 0.4035,
+    "is_not_sure": false,
+    "template_id": "other_14",
+    "top3": [
+      {
+        "category": "Health",
+        "score": 0.4035
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.2877
+      },
+      {
+        "category": "Travel",
+        "score": 0.13
+      }
+    ]
+  },
+  {
+    "text": "retirement party gift share 400",
+    "true_category": "Other",
+    "predicted_category": "Bills",
+    "confidence": 0.3027,
+    "is_not_sure": false,
+    "template_id": "other_14",
+    "top3": [
+      {
+        "category": "Bills",
+        "score": 0.3027
+      },
+      {
+        "category": "Entertainment",
+        "score": 0.2469
+      },
+      {
+        "category": "Shopping",
+        "score": 0.157
+      }
+    ]
+  },
+  {
+    "text": "friend kitta kadan kuduthen 500",
+    "true_category": "Other",
+    "predicted_category": "Health",
+    "confidence": 0.3652,
+    "is_not_sure": false,
+    "template_id": "other_21",
+    "top3": [
+      {
+        "category": "Health",
+        "score": 0.3652
+      },
+      {
+        "category": "Travel",
+        "score": 0.1364
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1346
+      }
+    ]
+  },
+  {
+    "text": "amma ku kaasu anupinen 3000",
+    "true_category": "Other",
+    "predicted_category": "Travel",
+    "confidence": 0.4824,
+    "is_not_sure": false,
+    "template_id": "other_21",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.4824
+      },
+      {
+        "category": "Bills",
+        "score": 0.1326
+      },
+      {
+        "category": "Shopping",
+        "score": 0.1093
+      }
+    ]
+  },
+  {
+    "text": "mudivetta salon la kuduthen 220",
+    "true_category": "Other",
+    "predicted_category": "Travel",
+    "confidence": 0.3015,
+    "is_not_sure": false,
+    "template_id": "other_21",
+    "top3": [
+      {
+        "category": "Travel",
+        "score": 0.3015
+      },
+      {
+        "category": "Shopping",
+        "score": 0.2516
+      },
+      {
+        "category": "Other",
+        "score": 0.2069
+      }
+    ]
+  }
+]

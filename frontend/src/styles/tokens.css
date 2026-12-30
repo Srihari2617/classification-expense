@@ -1,0 +1,91 @@
+:root {
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+
+  --container-max: 1180px;
+
+  /* Dynamic category ambient glow (updated on classify) */
+  --ambient-rgb: 14, 165, 233;
+  --ambient-strength: 0.14;
+
+  --cat-unsure: #F59E0B;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0B0E14;
+  --bg-elevated: #121720;
+  --surface: #151B25;
+  --surface-hover: #1C2432;
+  --surface-sunk: #0E1219;
+  --paper: #FAF7F0;
+  --paper-ink: #171A21;
+  --paper-muted: #5A6270;
+
+  --ink: #F3F5F8;
+  --ink-secondary: #B4BCC9;
+  --ink-muted: #828D9F;
+
+  --border: rgba(255, 255, 255, 0.085);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --glass-shine: rgba(255, 255, 255, 0.08);
+
+  --accent: #F3F5F8;
+  --accent-ink: #0B0E14;
+  --danger: #FB7185;
+  --danger-soft: rgba(251, 113, 133, 0.14);
+  --success: #34D399;
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --warning: #FBBF24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 12px 34px rgba(0, 0, 0, 0.36);
+  --shadow-receipt: 0 18px 44px rgba(0, 0, 0, 0.48), 0 4px 12px rgba(0, 0, 0, 0.3);
+  --ambient-strength: 0.15;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #F5F2EB;
+  --bg-elevated: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-hover: #FBF9F4;
+  --surface-sunk: #ECE8DE;
+  --paper: #FFFFFF;
+  --paper-ink: #171A21;
+  --paper-muted: #5F6775;
+
+  --ink: #14181F;
+  --ink-secondary: #414957;
+  --ink-muted: #646D7C;
+
+  --border: rgba(20, 24, 31, 0.09);
+  --border-strong: rgba(20, 24, 31, 0.18);
+  --glass-shine: rgba(255, 255, 255, 0.72);
+
+  --accent: #14181F;
+  --accent-ink: #F9F7F2;
+  --danger: #E11D48;
+  --danger-soft: rgba(225, 29, 72, 0.1);
+  --success: #059669;
+  --success-soft: rgba(5, 150, 105, 0.1);
+  --warning: #D97706;
+  --warning-soft: rgba(217, 119, 6, 0.11);
+
+  --shadow-sm: 0 2px 10px rgba(20, 24, 31, 0.05);
+  --shadow-md: 0 14px 36px rgba(20, 24, 31, 0.09);
+  --shadow-receipt: 0 20px 44px rgba(20, 24, 31, 0.16), 0 4px 10px rgba(20, 24, 31, 0.08);
+  --ambient-strength: 0.11;
+}
