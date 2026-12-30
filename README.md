@@ -4,6 +4,12 @@ A full-stack ML demo app that predicts the category of short Indian-context expe
 
 Built with **Python**, **pandas**, **scikit-learn**, **joblib**, **FastAPI**, **pytest**, **React (Vite)**, **Motion**, and **plain CSS**. No paid APIs, no database, and no login.
 
+## Live Demo
+
+- **Frontend (Vercel):** https://classification-expense-18m3.vercel.app
+- **Backend API (Render):** https://classification-expense.onrender.com
+- **API Docs (Swagger):** https://classification-expense.onrender.com/docs
+
 ---
 
 ## Features

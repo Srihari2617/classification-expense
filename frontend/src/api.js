@@ -1,4 +1,8 @@
-const API_BASE = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '');
+const DEFAULT_API_BASE = import.meta.env.DEV
+  ? '/api'
+  : 'https://classification-expense.onrender.com';
+
+const API_BASE = (import.meta.env.VITE_API_URL || DEFAULT_API_BASE).replace(/\/$/, '');
 
 async function parseErrorMessage(response) {
   try {
@@ -40,7 +44,9 @@ export async function predictExpense(text) {
     });
   } catch {
     throw new Error(
-      'Cannot reach the classifier API. Make sure the FastAPI server is running on port 8000.'
+      import.meta.env.DEV
+        ? 'Cannot reach the classifier API. Make sure the FastAPI server is running on port 8000.'
+        : 'Cannot reach the classifier API right now. The backend may be waking up or blocked by CORS — please retry in a moment.'
     );
   }
 
